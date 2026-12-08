@@ -232,6 +232,52 @@ JobPilot AI is designed around user-specific career data.
 
 ---
 
+
+## 📸 Product Showcase
+
+### 1. AI Career Assistant
+Your conversational career companion.
+
+![AI Career Assistant](docs/images/chatbot.png)
+
+### 2. Intelligent Job Discovery
+Search by job role, skills, or company.
+
+![Job Search](docs/images/job-search.png)
+
+![Job Search Results](docs/images/job-results.png)
+
+### 3. Saved Opportunities
+Keep interesting jobs bookmarked.
+
+![Saved Jobs](docs/images/saved-jobs.png)
+
+### 4. Application Tracker
+Track applications from saved to offer.
+
+![Application Tracker](docs/images/application-tracker.png)
+
+### 5. Resume Intelligence
+Analyze and tailor resumes for target roles.
+
+![Resume Intelligence](docs/images/resume-intelligence.png)
+
+### 6. AI Job Match Analyzer
+Compare your resume against job requirements.
+
+![Job Match Analyzer](docs/images/job-match-analyzer.png)
+
+### 7. AI Resume Builder
+Create resumes using your verified career profile.
+
+![Resume Builder](docs/images/resume-builder.png)
+
+### 8. Authentication
+Secure user login and registration.
+
+![Authentication](docs/images/authentication.png)
+
+
 ## 👨‍💻 Author
 
 **Ashish Vidyarthi**
